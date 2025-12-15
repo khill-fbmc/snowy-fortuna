@@ -1,0 +1,185 @@
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+    <script src="https://unpkg.com/aframe-animation-component@5.1.2/dist/aframe-animation-component.min.js"></script>
+    <script src="https://unpkg.com/aframe-look-at-component@0.8.0/dist/aframe-look-at-component.min.js"></script>
+    <script src="https://unpkg.com/@c-frame/aframe-particle-system-component@1.2.0/dist/aframe-particle-system-component.min.js"></script>
+  </head>
+
+  <body>
+    <!-- Fog added here -->
+    <a-scene fog="type: exponential; color: #cfd9df; density: 0.03">
+      <!-- Sky -->
+      <a-sky color="#87CEEB"></a-sky>
+
+      <a-assets>
+        <img id="bannerImage" src="/logo.png" />
+      </a-assets>
+
+      <!-- Billboard (aspect ratio preserved) -->
+      <!-- 6.1667 : 1 ratio -->
+      <a-entity position="0 15 -10" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          rotation="0 0 0"
+          scale="1 1 1"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -20 0; to: 0 20 0; dur: 2500; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="10 25 -15" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          rotation="0 0 0"
+          scale="1 1 1"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -20 0; to: 0 20 0; dur: 2500; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="-15 20 -20" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -15 0; to: 0 15 0; dur: 3000; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="0 30 -25" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -10 0; to: 0 10 0; dur: 3500; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="20 18 -30" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -20 0; to: 0 20 0; dur: 2800; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="-25 28 -35" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -12 0; to: 0 12 0; dur: 3200; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="15 35 -40" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -18 0; to: 0 18 0; dur: 2600; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <!-- Far left -->
+      <a-entity position="-40 10 -25" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -14 0; to: 0 14 0; dur: 3100; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="-50 38 -40" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -18 0; to: 0 18 0; dur: 2700; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <!-- Far right -->
+      <a-entity position="40 20 -25" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -16 0; to: 0 16 0; dur: 3000; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="55 32 -45" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -20 0; to: 0 20 0; dur: 2600; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <!-- Behind camera -->
+      <a-entity position="0 25 20" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -12 0; to: 0 12 0; dur: 3400; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="-20 18 30" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -15 0; to: 0 15 0; dur: 3200; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <a-entity position="25 35 35" look-at="[camera]">
+        <a-plane
+          src="#bannerImage"
+          width="9.3"
+          height="1.5"
+          material="transparent: true; side: double"
+          animation__sway="property: rotation; from: 0 -18 0; to: 0 18 0; dur: 2800; easing: easeInOutSine; loop: true; dir: alternate">
+        </a-plane>
+      </a-entity>
+
+      <!-- Snow -->
+      <a-entity
+        position="0 10 -5"
+        particle-system="preset: snow; particleCount: 6000; color: #ffffff"></a-entity>
+
+      <!-- Ground -->
+      <a-plane
+        color="#445566"
+        rotation="-90 0 0"
+        width="200"
+        height="200"
+        position="0 0 0"></a-plane>
+
+      <!-- Camera -->
+      <a-entity camera look-controls position="0 10 10"></a-entity>
+    </a-scene>
+  </body>
+</html>
